@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #ffc1d6, #e7f1ec);
+  color: #444;
+  padding: 2.3rem 1rem;
+  text-align: center;
+  border-bottom-left-radius: 28px;
+  border-bottom-right-radius: 28px;
+}
+
+header h1 {
+  margin-bottom: 0.3rem;
+  font-size: 2.05rem;
+}
+
+header p {
+  opacity: 0.95;
+  font-size: 0.95rem;
+}
+
+/* NAV */
+nav {
+  margin: -1.2rem auto 1.3rem;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  gap: 1.3rem;
+  padding: 0.8rem 1.6rem;
+  width: fit-content;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(255, 160, 190, 0.25);
+}
+
+nav a {
+  text-decoration: none;
+  color: #8a8a8a;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  color: #f06292;
+}
+
+/* MAIN */
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 1.4rem 1.2rem;
+}
+
+/* CARD SECTION */
+section {
+  background: #ffffff;
+  padding: 1.3rem 1.5rem;
+  border-radius: 18px;
+  margin-bottom: 1.4rem;
+  box-shadow: 0 10px 26px rgba(255, 160, 190, 0.18);
+}
+
+section h2 {
+  margin-bottom: 0.6rem;
+  color: #8fb8a6; /* HIJAU LEBIH KALEM */
+  font-size: 1.1rem;
+}
+
+section p,
+section li {
+  font-size: 0.92rem;
+}
+
+/* LIST */
+ul {
+  padding-left: 1.1rem;
+}
+
+/* BUTTON */
+button {
+  background: #a8cdbd; /* HIJAU DIKALEMIN */
+  color: #ffffff;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  background: #97bead;
+}
+
+/* MESSAGE */
+#message {
+  margin-top: 0.6rem;
+  font-weight: 500;
+  color: #8fb8a6;
+  font-size: 0.9rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background: transparent;
+  color: #aaa;
+  padding: 1rem;
+  font-size: 0.75rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.7rem;
+  }
+
+  nav {
+    flex-wrap: wrap;
+  }
+}
